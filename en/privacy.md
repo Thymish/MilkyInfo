@@ -3,9 +3,6 @@ title: Milky Privacy Policy
 lang: en
 ---
 
-> **Draft, pending review.** This text describes what the app's code does as of
-> December 10, 2026. It has not yet been reviewed by a lawyer.
-
 *[Version française](../confidentialite)*
 
 # Privacy Policy
@@ -28,7 +25,8 @@ data: [thymishstudio@gmail.com](mailto:thymishstudio@gmail.com).
 ### Without an account
 
 You can use Milky without an account: tap **Get started** on the welcome screen. Everything you
-enter then stays **only on your phone**. Nothing is sent to our servers.
+enter then stays **only on your phone**. Nothing is sent to our servers. Only an anonymous
+identifier is created with RevenueCat (see “Purchases”) so the premium plan remains available.
 
 ### Your account
 

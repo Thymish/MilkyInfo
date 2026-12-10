@@ -3,9 +3,6 @@ title: Politique de confidentialité de Milky
 lang: fr
 ---
 
-> **Brouillon, à faire relire.** Ce texte décrit ce que fait le code de l'application au
-> 10 décembre 2026. Il n'a pas encore été relu par un juriste.
-
 *[English version](en/privacy)*
 
 # Politique de confidentialité
@@ -31,6 +28,8 @@ sur vos données :
 
 Vous pouvez utiliser Milky sans compte : touchez **Commencer** à l'accueil. Dans ce cas, tout ce
 que vous saisissez reste **uniquement sur votre téléphone**. Rien n'est envoyé à nos serveurs.
+Seul un identifiant anonyme est créé auprès de RevenueCat (voir « Les achats ») pour que l'offre
+premium reste disponible.
 
 ### Votre compte
 
