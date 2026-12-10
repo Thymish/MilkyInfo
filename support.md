@@ -1,8 +1,13 @@
 ---
 title: Support de Milky
+lang: fr
 ---
 
+*[English version](en/support)*
+
 # Support
+
+Milky vous aide à suivre les biberons de votre bébé, seul ou à plusieurs.
 
 Une question, un problème, une idée ? Écrivez‑nous à
 [thymishstudio@gmail.com](mailto:thymishstudio@gmail.com). Nous répondons en général sous 48 heures.
@@ -11,6 +16,12 @@ Pour nous aider à comprendre, précisez si possible votre modèle d'iPhone, la 
 version de Milky (visible dans **Réglages → Informations**).
 
 ## Questions fréquentes
+
+### Dois‑je créer un compte ?
+
+Non. Touchez **Commencer** pour utiliser Milky sans compte : tout reste sur votre téléphone. La
+connexion avec votre compte Apple (**Se connecter**) n'est demandée que pour passer à l'offre
+premium ou rejoindre l'espace d'un proche.
 
 ### Mes biberons sont‑ils sauvegardés ?
 

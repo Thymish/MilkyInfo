@@ -1,10 +1,16 @@
 ---
 title: Politique de confidentialité de Milky
+lang: fr
 ---
+
+> **Brouillon, à faire relire.** Ce texte décrit ce que fait le code de l'application au
+> 10 décembre 2026. Il n'a pas encore été relu par un juriste.
+
+*[English version](en/privacy)*
 
 # Politique de confidentialité
 
-*Dernière mise à jour : 30 octobre 2026*
+*Dernière mise à jour : 10 décembre 2026*
 
 Milky est une application iOS qui vous aide à suivre les biberons de votre bébé, seul ou à plusieurs.
 Cette page décrit les données que Milky traite, pourquoi, où elles sont stockées et comment les
@@ -21,18 +27,24 @@ sur vos données :
 
 ## Les données traitées
 
+### Sans compte
+
+Vous pouvez utiliser Milky sans compte : touchez **Commencer** à l'accueil. Dans ce cas, tout ce
+que vous saisissez reste **uniquement sur votre téléphone**. Rien n'est envoyé à nos serveurs.
+
 ### Votre compte
 
-Milky vous demande de vous connecter avec **Sign in with Apple**. Nous recevons un identifiant de
-compte et, selon votre choix au moment de la connexion, votre adresse e‑mail ou une adresse relais
-fournie par Apple. Nous n'avons jamais accès à votre mot de passe Apple.
+Pour passer à l'offre premium ou rejoindre l'espace d'un proche, vous vous connectez avec
+**Sign in with Apple**. Nous recevons alors un identifiant de compte et, selon votre choix au
+moment de la connexion, votre prénom et votre adresse e‑mail ou une adresse relais fournie par
+Apple. Nous n'avons jamais accès à votre mot de passe Apple.
 
-### Votre profil
+### Votre profil et vos enfants
 
 Ce que vous saisissez à l'accueil et dans les réglages : votre prénom, le prénom et la date de
-naissance de votre bébé, et votre choix de thème (clair, sombre ou automatique). Le profil est
-enregistré sur nos serveurs pour tous les comptes, gratuits compris, afin de le retrouver après une
-réinstallation.
+naissance de chaque enfant suivi, et votre choix de thème (clair, sombre ou automatique). Dès que
+vous êtes connecté, le profil est enregistré sur nos serveurs, offre gratuite comprise, afin de le
+retrouver après une réinstallation.
 
 ### Les biberons
 
@@ -47,14 +59,21 @@ la saisie.
 ### Le partage avec des proches
 
 Avec l'offre premium, vous pouvez inviter des proches dans votre espace grâce à un code à six
-chiffres. Les membres d'un espace voient les biberons et le prénom du bébé, ainsi que les prénoms
-des autres membres. Le titulaire de l'espace peut retirer un invité à tout moment.
+chiffres, valable sept jours et une seule fois. Les membres d'un espace voient les biberons et le
+prénom de l'enfant, ainsi que les prénoms des autres membres. Le titulaire de l'espace peut retirer
+un invité à tout moment.
 
 ### Les achats
 
 Les paiements sont traités par Apple : nous ne voyons jamais vos coordonnées bancaires. Pour gérer
-l'abonnement et l'achat à vie, nous utilisons RevenueCat, qui reçoit l'identifiant de votre compte
-Milky et l'historique de vos achats dans l'application.
+l'abonnement et l'achat à vie, nous utilisons RevenueCat, qui reçoit un identifiant technique
+(anonyme, puis celui de votre compte Milky une fois connecté) et l'historique de vos achats dans
+l'application.
+
+### Les widgets
+
+Les widgets de l'écran d'accueil lisent les données déjà présentes sur votre téléphone. Ils ne se
+connectent à aucun serveur.
 
 ## Pourquoi nous traitons ces données
 
@@ -79,7 +98,8 @@ autre source.
 
 Vos données sont conservées tant que votre compte existe. Si vous quittez l'offre premium, les
 biberons déjà synchronisés restent sur nos serveurs jusqu'à la suppression de votre compte, et
-redeviennent disponibles si vous vous réabonnez.
+redeviennent disponibles si vous vous réabonnez. Un code d'invitation non utilisé expire au bout de
+sept jours.
 
 ## Supprimer votre compte
 
@@ -90,7 +110,8 @@ immédiate et définitive :
 - si vous êtes titulaire d'un espace, ses biberons sont effacés et vos invités perdent l'accès ;
 - l'autorisation donnée à Milky via Sign in with Apple est révoquée.
 
-Les données présentes sur votre téléphone disparaissent lorsque vous supprimez l'application.
+Les données présentes sur votre téléphone disparaissent lorsque vous supprimez l'application. Sans
+compte, il n'y a rien à supprimer sur nos serveurs.
 
 Vous pouvez aussi demander la suppression par e‑mail à
 [thymishstudio@gmail.com](mailto:thymishstudio@gmail.com).
@@ -106,7 +127,7 @@ Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une 
 
 ## Enfants
 
-Milky s'adresse aux parents et aux proches qui s'occupent d'un bébé. Les informations sur le bébé
+Milky s'adresse aux parents et aux proches qui s'occupent d'un bébé. Les informations sur l'enfant
 (prénom, date de naissance, biberons) sont saisies par un adulte, qui reste maître de leur partage
 et de leur suppression.
 
