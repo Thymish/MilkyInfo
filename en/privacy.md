@@ -7,7 +7,7 @@ lang: en
 
 # Privacy Policy
 
-*Last updated: December 10, 2026*
+*Last updated: December 13, 2026*
 
 Milky is an iOS app that helps you track your baby's bottle feeds, on your own or together with
 others. This page explains which data Milky processes, why, where it is stored and how to delete it.
@@ -17,8 +17,10 @@ the app work.
 
 ## Who is responsible for your data
 
-Milky is published by Thomas Dujardin, sole proprietor (Thymish Studio). For any question about your
-data: [thymishstudio@gmail.com](mailto:thymishstudio@gmail.com).
+Milky is published by Thomas Dujardin, sole proprietor (SIREN 794 289 439), 59 rue de Ponthieu,
+75008 Paris, France, who is the controller of your data. For any question about your data:
+[thymishstudio@gmail.com](mailto:thymishstudio@gmail.com). See also the
+[legal notice](legal-notice).
 
 ## Data we process
 

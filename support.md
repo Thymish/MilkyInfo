@@ -75,5 +75,6 @@ de ce qui est effacé figure dans la
 ## Liens utiles
 
 - [Politique de confidentialité](confidentialite)
+- [Mentions légales](mentions-legales)
 - [Conditions d'utilisation](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
   (contrat de licence standard d'Apple)

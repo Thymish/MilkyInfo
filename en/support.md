@@ -72,5 +72,6 @@ the [privacy policy](privacy).
 ## Useful links
 
 - [Privacy policy](privacy)
+- [Legal notice](legal-notice)
 - [Terms of use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
   (Apple's standard license agreement)

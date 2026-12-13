@@ -7,7 +7,7 @@ lang: fr
 
 # Politique de confidentialité
 
-*Dernière mise à jour : 10 décembre 2026*
+*Dernière mise à jour : 13 décembre 2026*
 
 Milky est une application iOS qui vous aide à suivre les biberons de votre bébé, seul ou à plusieurs.
 Cette page décrit les données que Milky traite, pourquoi, où elles sont stockées et comment les
@@ -18,9 +18,10 @@ servent uniquement à faire fonctionner l'application.
 
 ## Qui est responsable de vos données
 
-Milky est éditée par Thomas Dujardin, entrepreneur individuel (Thymish Studio). Pour toute question
-sur vos données :
-[thymishstudio@gmail.com](mailto:thymishstudio@gmail.com).
+Milky est éditée par Thomas Dujardin, entrepreneur individuel (SIREN 794 289 439), 59 rue de
+Ponthieu, 75008 Paris, France, responsable du traitement de vos données. Pour toute question sur
+vos données : [thymishstudio@gmail.com](mailto:thymishstudio@gmail.com). Voir aussi les
+[mentions légales](mentions-legales).
 
 ## Les données traitées
 
