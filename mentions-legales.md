@@ -12,6 +12,7 @@ lang: fr
 L'application Milky et ce site sont édités par **Thomas Dujardin**, entrepreneur individuel.
 
 - SIREN : 794 289 439, immatriculé au Registre national des entreprises (RNE)
+- TVA intracommunautaire : FR85 794 289 439
 - Adresse : 59 rue de Ponthieu, 75008 Paris, France
 - Téléphone : [+33 7 66 79 90 88](tel:+33766799088)
 - E‑mail : [thymishstudio@gmail.com](mailto:thymishstudio@gmail.com)
