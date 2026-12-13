@@ -14,7 +14,7 @@ The Milky app and this website are published by **Thomas Dujardin**, sole propri
 
 - SIREN: 794 289 439, registered with the French national business register (RNE)
 - Address: 59 rue de Ponthieu, 75008 Paris, France
-- Phone: [TO BE COMPLETED]
+- Phone: [+33 7 66 79 90 88](tel:+33766799088)
 - Email: [thymishstudio@gmail.com](mailto:thymishstudio@gmail.com)
 
 Publication director: Thomas Dujardin.
